@@ -11,7 +11,7 @@ st.components.v1.html(
 )
 
 # --- 1. パスワード認証システム ---
-CORRECT_PASSWORD = "198339"  # ← ここに実際のパスワードを書く
+CORRECT_PASSWORD = "682737"  # ← ここに実際のパスワードを書く
 
 if "authenticated" not in st.session_state:
     st.session_state.authenticated = False
